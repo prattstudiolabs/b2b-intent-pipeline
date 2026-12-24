@@ -1,0 +1,6 @@
+{
+  "name": "IntentPipe B2B Integration Prototype",
+  "description": "Local zero-cost B2B buyer-intent webhook pipeline converting storefront spec views into enriched sales rep tasks with SQLite, idempotency, fallback review queue, and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

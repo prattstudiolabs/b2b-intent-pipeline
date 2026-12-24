@@ -1,0 +1,155 @@
+{
+  "accounts": [
+    {
+      "account_id": "ACC-1001",
+      "account_name": "Apex Precision Hydraulics",
+      "pricing_tier": "Enterprise",
+      "discount_pct": 12.0,
+      "assigned_rep": "Elena Vance",
+      "rep_email": "e.vance@industrial-supply.local",
+      "region": "Midwest US"
+    },
+    {
+      "account_id": "ACC-1002",
+      "account_name": "Meridian Heavy Fabrication",
+      "pricing_tier": "Strategic",
+      "discount_pct": 15.0,
+      "assigned_rep": "Marcus Sterling",
+      "rep_email": "m.sterling@industrial-supply.local",
+      "region": "Great Lakes"
+    },
+    {
+      "account_id": "ACC-1003",
+      "account_name": "Cascade Automated Packaging",
+      "pricing_tier": "Preferred",
+      "discount_pct": 8.0,
+      "assigned_rep": "Priya Nair",
+      "rep_email": "p.nair@industrial-supply.local",
+      "region": "Pacific Northwest"
+    },
+    {
+      "account_id": "ACC-1004",
+      "account_name": "Redstone Energy Systems",
+      "pricing_tier": "Enterprise",
+      "discount_pct": 12.0,
+      "assigned_rep": "David Kowalski",
+      "rep_email": "d.kowalski@industrial-supply.local",
+      "region": "Gulf Coast"
+    },
+    {
+      "account_id": "ACC-1005",
+      "account_name": "Boreal Mining Equipment",
+      "pricing_tier": "Standard",
+      "discount_pct": 0.0,
+      "assigned_rep": "Hannah Lindqvist",
+      "rep_email": "h.lindqvist@industrial-supply.local",
+      "region": "Mountain West"
+    }
+  ],
+  "skus": [
+    {
+      "sku": "IND-BRG-205",
+      "product_name": "Angular Contact Spindle Bearing 45mm",
+      "category": "Bearings",
+      "stock_quantity": 148,
+      "reorder_threshold": 25,
+      "unit_price_usd": 184.50,
+      "warehouse_code": "WH-CHI-01",
+      "last_synced_at": "2026-12-24T14:00:00Z"
+    },
+    {
+      "sku": "IND-VALVE-440",
+      "product_name": "High-Pressure Proportional Hydraulic Valve",
+      "category": "Fluid Power",
+      "stock_quantity": 4,
+      "reorder_threshold": 15,
+      "unit_price_usd": 1240.00,
+      "warehouse_code": "WH-CHI-01",
+      "last_synced_at": "2026-12-24T14:15:00Z"
+    },
+    {
+      "sku": "IND-PUMP-910",
+      "product_name": "Axial Piston Variable Displacement Pump",
+      "category": "Fluid Power",
+      "stock_quantity": 2,
+      "reorder_threshold": 8,
+      "unit_price_usd": 2890.00,
+      "warehouse_code": "WH-HOU-02",
+      "last_synced_at": "2026-12-24T14:10:00Z"
+    },
+    {
+      "sku": "IND-MTR-315",
+      "product_name": "15HP Inverter-Duty 3-Phase AC Motor",
+      "category": "Motors & Drives",
+      "stock_quantity": 36,
+      "reorder_threshold": 10,
+      "unit_price_usd": 1625.00,
+      "warehouse_code": "WH-CLE-01",
+      "last_synced_at": "2026-12-24T13:45:00Z"
+    },
+    {
+      "sku": "IND-SENS-108",
+      "product_name": "IP69K Inductive Proximity Sensor M18",
+      "category": "Automation",
+      "stock_quantity": 412,
+      "reorder_threshold": 50,
+      "unit_price_usd": 68.00,
+      "warehouse_code": "WH-SEA-03",
+      "last_synced_at": "2026-12-24T14:20:00Z"
+    },
+    {
+      "sku": "IND-GEAR-602",
+      "product_name": "Helical Inline Gearbox 20:1 Ratio",
+      "category": "Power Transmission",
+      "stock_quantity": 19,
+      "reorder_threshold": 10,
+      "unit_price_usd": 945.00,
+      "warehouse_code": "WH-CLE-01",
+      "last_synced_at": "2026-12-24T14:05:00Z"
+    },
+    {
+      "sku": "IND-PLC-770",
+      "product_name": "Modular Safety PLC Controller 24VDC",
+      "category": "Automation",
+      "stock_quantity": 6,
+      "reorder_threshold": 12,
+      "unit_price_usd": 2150.00,
+      "warehouse_code": "WH-SEA-03",
+      "last_synced_at": "2026-12-24T14:18:00Z"
+    },
+    {
+      "sku": "IND-SEAL-504",
+      "product_name": "Viton High-Temp Rotary Shaft Seal Kit",
+      "category": "Sealing",
+      "stock_quantity": 285,
+      "reorder_threshold": 40,
+      "unit_price_usd": 42.75,
+      "warehouse_code": "WH-HOU-02",
+      "last_synced_at": "2026-12-24T13:55:00Z"
+    },
+    {
+      "sku": "IND-CONV-820",
+      "product_name": "Heavy-Duty Modular Belt Conveyor Drive Roller",
+      "category": "Material Handling",
+      "stock_quantity": 54,
+      "reorder_threshold": 15,
+      "unit_price_usd": 318.00,
+      "warehouse_code": "WH-CHI-01",
+      "last_synced_at": "2026-12-24T14:02:00Z"
+    },
+    {
+      "sku": "IND-FILT-330",
+      "product_name": "Duplex Stainless Cartridge Hydraulic Filter",
+      "category": "Filtration",
+      "stock_quantity": 27,
+      "reorder_threshold": 10,
+      "unit_price_usd": 510.00,
+      "warehouse_code": "WH-HOU-02",
+      "last_synced_at": "2026-12-24T14:12:00Z"
+    }
+  ],
+  "missing_sku_test_case": {
+    "sku": "SKU-UNKNOWN-999",
+    "description": "Intentionally absent from erp_skus to verify clean fallback warning and review_queue routing without HTTP 500 errors."
+  }
+}
